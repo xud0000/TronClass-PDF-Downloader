@@ -23,7 +23,9 @@ jobs:
       - run: npm test
       - name: Read extension version
         id: version
-        run: echo "value=$(node -p \"require('./manifest.json').version\")" >> "$GITHUB_OUTPUT"
+        run: |
+          VERSION=$(node --input-type=module -e 'import { readFileSync } from "node:fs"; console.log(JSON.parse(readFileSync("manifest.json", "utf8")).version)')
+          echo "value=$VERSION" >> "$GITHUB_OUTPUT"
       - name: Build extension ZIP
         run: |
           mkdir -p dist
