@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TronClass PDF Downloader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path d="M10 7.5h8.5L23 12v12.5H10z"/><path d="M18.5 7.5V12H23M16.5 14.5v6m-2.5-2 2.5 2.5 2.5-2.5"/></svg>
+      </div>
+      <div><h1 data-i18n="settingsTitle">設定</h1><p>TronClass PDF Downloader</p></div>
+    </header>
+
+    <section class="glass-card">
+      <fieldset>
+        <legend data-i18n="appearance">外觀</legend>
+        <label><input type="radio" name="theme" value="system"><span data-i18n="themeSystem">跟隨系統</span></label>
+        <label><input type="radio" name="theme" value="light"><span data-i18n="themeLight">淺色</span></label>
+        <label><input type="radio" name="theme" value="dark"><span data-i18n="themeDark">深色</span></label>
+      </fieldset>
+
+      <div class="separator"></div>
+
+      <label class="switch-row">
+        <span><strong data-i18n="askDownloadLocation">每次詢問下載位置</strong><small data-i18n="askDownloadLocationDescription">顯示另存新檔視窗。</small></span>
+        <input id="save-as" type="checkbox" role="switch">
+      </label>
+    </section>
+
+    <p class="language-note" data-i18n="languageFollowsBrowser">介面語言跟隨瀏覽器設定。</p>
+    <p id="saved" class="saved" role="status"></p>
+
+    <footer>
+      <span data-version>v1.0.0</span>
+      <a href="../PRIVACY.md" target="_blank" data-i18n="privacyPolicy">隱私權政策</a>
+      <a href="https://github.com/xud0000/TronClass-PDF-Downloader" target="_blank" rel="noreferrer">GitHub</a>
+    </footer>
+  </main>
+  <script src="options.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "tronclass-pdf-downloader",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/utils.test.js && node tests/content.test.js && node tests/downloader.test.js && node tests/manifest.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
